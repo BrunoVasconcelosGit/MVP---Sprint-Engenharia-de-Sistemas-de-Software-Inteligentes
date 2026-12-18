@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+    <title>Psicologia Virtual</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="col-sm-12 d-flex justify-content-end">
+            <a href="index.html">
+                <button type="button" class="btn btn-primary">MENU</button>
+            </a>
+        </div>
+        <div class="title">
+            <h1>Predição de Depressão</h1>
+        </div>
+        <div class="subtitle">
+            <h3>ferramenta auxiliar de autoanálise</h3>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="row justify-content-center mt-4 mb-2">
+
+
+            <section class="estilo-card col-sm-12 col-md-6">
+
+                <div class="row mb-3">
+                    <div class="col-sm-12">
+                        Preencha os dados abaixo para realizar a análise.
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="sex" class="form-label">Sexo</label>
+                        <select class="form-select" id="sex" name="sex">
+                            <option value="">Selecione</option>
+                            <option value="1">Masculino</option>
+                            <option value="0">Feminino</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="Age" class="form-label">Idade</label>
+                        <input type="number" class="form-control" id="Age" name="Age" min="1">
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="Married" class="form-label">Estado civil</label>
+                        <select class="form-select" id="Married" name="Married">
+                            <option value="">Selecione</option>
+                            <option value="1">Casado(a)</option>
+                            <option value="0">Solteiro(a)</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="Number_children" class="form-label">Número de filhos</label>
+                        <input type="number" class="form-control" id="Number_children" name="Number_children" min="0">
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="education_level" class="form-label">Nível de escolaridade</label>
+                        <input type="number" class="form-control" id="education_level" name="education_level" min="0">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="total_members" class="form-label">Total de pessoas na família</label>
+                        <input type="number" class="form-control" id="total_members" name="total_members" min="1">
+                    </div>
+                </div>
+
+                <hr>
+
+                <h5>Patrimônio</h5>
+
+                <div class="row mb-3">
+                    <div class="col-sm-12">
+                        <label for="gained_asset" class="form-label">Patrimônio adquirido</label>
+                        <input type="number" class="form-control" id="gained_asset" name="gained_asset" min="0">
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-sm-12">
+                        <label for="durable_asset" class="form-label">Bens duráveis</label>
+                        <input type="number" class="form-control" id="durable_asset" name="durable_asset" min="0">
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-sm-12">
+                        <label for="save_asset" class="form-label">Patrimônio poupado</label>
+                        <input type="number" class="form-control" id="save_asset" name="save_asset" min="0">
+                    </div>
+                </div>
+
+                <hr>
+
+                <h5>Despesas</h5>
+
+                <div class="row mb-3">
+                    <div class="col-sm-12">
+                        <label for="living_expenses" class="form-label">Despesas de moradia</label>
+                        <input type="number" class="form-control" id="living_expenses" name="living_expenses" min="0">
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-sm-12">
+                        <label for="other_expenses" class="form-label">Outras despesas</label>
+                        <input type="number" class="form-control" id="other_expenses" name="other_expenses" min="0">
+                    </div>
+                </div>
+
+                <hr>
+
+                <h5>Renda</h5>
+
+                <div class="row mb-3">
+                    <div class="col-sm-12">
+                        <label for="incoming_salary" class="form-label">Recebe salário?</label>
+                        <select class="form-select" id="incoming_salary" name="incoming_salary">
+                            <option value="">Selecione</option>
+                            <option value="1">Sim</option>
+                            <option value="0">Não</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row mt-4">
+                    <div class="d-grid gap-2">
+                        <button type="button" class="btn btn-outline-primary" onclick="realizarPredicao()">
+                            Realizar análise
+                        </button>
+                    </div>
+                </div>
+
+                <div class="row mt-3">
+                    <div class="d-grid gap-2">
+                        <button type="button" class="btn btn-outline-dark" onclick="location.reload()">
+                            Limpar
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+
+        </div>
+
+        <div id="resultadoPredicao"></div>
+
+    </div>
+
+    <script src="predicao.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

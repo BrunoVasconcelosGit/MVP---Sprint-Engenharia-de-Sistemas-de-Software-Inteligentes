@@ -1,0 +1,36 @@
+{
+  "colunas": [
+    "sex",
+    "Age",
+    "Married",
+    "Number_children",
+    "education_level",
+    "total_members",
+    "gained_asset",
+    "durable_asset",
+    "save_asset",
+    "living_expenses",
+    "other_expenses",
+    "incoming_salary",
+    "incoming_own_farm",
+    "incoming_business",
+    "incoming_no_business",
+    "incoming_agricultural",
+    "farm_expenses",
+    "labor_primary",
+    "lasting_investment",
+    "no_lasting_investmen"
+  ],
+  "limiar": 0.5,
+  "medianas": {
+    "incoming_own_farm": 0.0,
+    "incoming_business": 0.0,
+    "incoming_no_business": 0.0,
+    "incoming_agricultural": 30028818.0,
+    "farm_expenses": 31363432.0,
+    "labor_primary": 0.0,
+    "lasting_investment": 28411718.0,
+    "no_lasting_investmen": 28292707.0
+  },
+  "sklearn_version": "1.9.1"
+}

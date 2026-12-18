@@ -1,0 +1,27 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 15px;
+}
+
+body {
+    background: url('img/brain-background.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+.title,
+.subtitle {
+    text-align: center;
+}
+
+.estilo-card {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 18px;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+.badge {
+    font-size: 20px !important;
+}
