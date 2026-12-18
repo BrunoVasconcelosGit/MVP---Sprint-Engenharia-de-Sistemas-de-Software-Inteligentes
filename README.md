@@ -6,13 +6,14 @@ Projeto desenvolvido como MVP da Sprint de Engenharia de Sistemas de Software In
 
 O projeto explora diferentes algoritmos de classificação, técnicas de preparação dos dados e otimização de hiperparâmetros para selecionar um modelo preditivo.
 
-# Tecnologias utilizadas
+# Principais Tecnologias utilizadas
 
 - **Python**
 - **Google Colab**
 - **Pandas e NumPy** – Manipulação e preparação dos dados.
 - **Matplotlib** – Visualização dos resultados.
 - **Scikit-learn** – Construção, treinamento e avaliação dos modelos.
+- **Entre outros**
 
 # Considerações finais
 
